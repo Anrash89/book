@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Зайка ищет попу и идет на горшок</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div>
+        <div class="eyebrow">Интерактивная книжка</div>
+        <h1>Зайка ищет попу и идет на горшок</h1>
+      </div>
+      <button id="soundBtn" class="icon-btn" type="button" aria-label="Включить звук">🔈</button>
+    </header>
+
+    <main class="stage" aria-live="polite">
+      <button id="prevBtn" class="nav nav-left" type="button" aria-label="Предыдущая страница">‹</button>
+
+      <section class="book-shell">
+        <div class="book-glow"></div>
+        <div id="pageCard" class="page-card">
+          <div class="page-side page-front">
+            <img id="pageImage" alt="Страница книжки" draggable="false" />
+            <div id="interactiveLayer" class="interactive-layer"></div>
+          </div>
+        </div>
+      </section>
+
+      <button id="nextBtn" class="nav nav-right" type="button" aria-label="Следующая страница">›</button>
+    </main>
+
+    <footer class="controls">
+      <div class="progress-wrap">
+        <div class="progress-line"><div id="progressFill"></div></div>
+        <div id="pageCounter" class="page-counter"></div>
+      </div>
+
+      <div class="bottom-actions">
+        <button id="prevBottom" class="soft-btn" type="button">Назад</button>
+        <button id="restartBtn" class="soft-btn ghost" type="button">В начало</button>
+        <button id="nextBottom" class="soft-btn primary" type="button">Дальше</button>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
